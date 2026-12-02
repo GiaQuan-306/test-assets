@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="How the Microsoft Store edition of Video Download Desk handles network requests, preferences, and downloads."
+    />
+    <title>Privacy policy | Video Download Desk</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --background: #f4f7f6;
+        --surface: #fff;
+        --text: #162620;
+        --muted: #41554d;
+        --accent: #14604b;
+        --border: #c7d6ce;
+        font-family: "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --background: #101418;
+          --surface: #1d252c;
+          --text: #e8edf2;
+          --muted: #b9c8c2;
+          --accent: #76d7b5;
+          --border: #50635c;
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--background);
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      .wrap {
+        width: min(100% - 2rem, 48rem);
+        margin-inline: auto;
+      }
+      header {
+        padding-block: 1.75rem 1rem;
+      }
+      header p {
+        margin: 0.25rem 0 0.75rem;
+        color: var(--muted);
+      }
+      .brand {
+        font-size: 1.2rem;
+        font-weight: 700;
+      }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.25rem 1rem;
+      }
+      nav a,
+      .language {
+        display: inline-flex;
+        align-items: center;
+        min-height: 2rem;
+      }
+      nav [aria-current="page"] {
+        color: var(--text);
+        font-weight: 700;
+      }
+
+      main {
+        padding: clamp(1rem, 4vw, 2rem);
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+      }
+
+      h1,
+      h2,
+      h3 {
+        line-height: 1.25;
+      }
+      h1 {
+        margin: 0 0 0.75rem;
+        font-size: clamp(1.7rem, 5vw, 2.25rem);
+      }
+      h2 {
+        margin: 1.75rem 0 0.5rem;
+        font-size: 1.25rem;
+      }
+      h3 {
+        margin: 1.25rem 0 0.4rem;
+        font-size: 1.05rem;
+      }
+      p,
+      ul {
+        margin: 0.6rem 0;
+      }
+      ul {
+        padding-inline-start: 1.35rem;
+      }
+      li + li {
+        margin-block-start: 0.35rem;
+      }
+      [lang="vi"].translation {
+        margin-block-start: 2rem;
+        padding-block-start: 0.25rem;
+        border-block-start: 1px solid var(--border);
+      }
+      a {
+        color: var(--accent);
+        text-underline-offset: 0.2em;
+        overflow-wrap: anywhere;
+      }
+      :focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 4px;
+      }
+      .skip {
+        position: absolute;
+        top: 0.5rem;
+        left: 1rem;
+        padding: 0.4rem 0.8rem;
+        transform: translateY(-200%);
+        background: var(--surface);
+      }
+      .skip:focus {
+        transform: none;
+      }
+      footer {
+        padding-block: 0.85rem 1.75rem;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap">
+      <a class="brand" href="index.html">Video Download Desk</a>
+      <p>Microsoft Store edition</p>
+      <nav aria-label="Site navigation">
+        <a href="index.html">Overview</a>
+        <a href="privacy-policy.html" aria-current="page">Privacy</a>
+        <a href="terms-of-use.html">Terms</a>
+        <a href="licenses.html">Licenses</a>
+      </nav>
+    </header>
+    <main class="wrap" id="main" tabindex="-1">
+      <h1>Privacy policy</h1>
+      <p>This policy applies to the Microsoft Store edition of Video Download Desk.</p>
+      <a class="language" href="#vi" lang="vi">Đọc bản tiếng Việt</a>
+      <h2>Network requests</h2>
+      <p>
+        When you inspect or download a direct media link, the app sends a request to the source
+        server and any supported redirect destinations. Those services can receive the requested URL
+        and your IP address. Their own privacy practices apply.
+      </p>
+      <p>
+        The app processes media on your device. It has no user accounts, advertising, built-in
+        analytics, or developer-operated service for receiving your downloads or download history.
+      </p>
+      <h2>Data kept on your device</h2>
+      <ul>
+        <li>
+          Preferences include your output folder, language, appearance, default format, and download
+          concurrency.
+        </li>
+        <li>
+          History can contain the media name, format, status, timestamps, file size, and output
+          path. The app does not store the original source URL or its query parameters in History.
+        </li>
+        <li>
+          The app writes temporary files while downloading or processing. The completed file is
+          saved in the folder you choose.
+        </li>
+      </ul>
+      <h2>Managing your data</h2>
+      <p>
+        Remove an entry from History to delete the record. You can delete saved video and audio
+        files separately in File Explorer.
+      </p>
+      <h2>Contact</h2>
+      <p>
+        For privacy questions, use the publisher support contact on the app’s Microsoft Store
+        listing.
+      </p>
+      <section class="translation" id="vi" lang="vi" aria-labelledby="vi-title">
+        <h2 id="vi-title">Chính sách riêng tư</h2>
+        <p>Chính sách này áp dụng cho Video Download Desk bản Microsoft Store.</p>
+        <h3>Yêu cầu qua mạng</h3>
+        <p>
+          Khi bạn kiểm tra hoặc tải một liên kết tệp media trực tiếp, ứng dụng gửi yêu cầu đến máy
+          chủ nguồn và các đích chuyển hướng được hỗ trợ. Các dịch vụ đó có thể nhận URL được yêu
+          cầu và địa chỉ IP của bạn. Chính sách riêng tư của từng dịch vụ áp dụng cho các yêu cầu
+          đó.
+        </p>
+        <p>
+          Ứng dụng xử lý media trên thiết bị của bạn. Ứng dụng không có tài khoản người dùng, quảng
+          cáo, công cụ phân tích tích hợp hay máy chủ của nhà phát hành để nhận tệp hoặc lịch sử tải
+          của bạn.
+        </p>
+        <h3>Dữ liệu lưu trên thiết bị</h3>
+        <ul>
+          <li>
+            Cài đặt có thể gồm thư mục lưu, ngôn ngữ, giao diện, định dạng mặc định và số lượt tải
+            đồng thời.
+          </li>
+          <li>
+            Lịch sử có thể chứa tên media, định dạng, trạng thái, thời gian, dung lượng và đường dẫn
+            tệp đầu ra. Ứng dụng không lưu URL nguồn gốc hoặc tham số truy vấn của URL đó trong Lịch
+            sử.
+          </li>
+          <li>
+            Ứng dụng tạo tệp tạm khi tải hoặc xử lý. Tệp hoàn tất được lưu vào thư mục bạn chọn.
+          </li>
+        </ul>
+        <h3>Quản lý dữ liệu</h3>
+        <p>
+          Bạn có thể xóa mục trong Lịch sử để xóa bản ghi. Để xóa video hoặc audio đã lưu, dùng File
+          Explorer.
+        </p>
+        <h3>Liên hệ</h3>
+        <p>
+          Nếu có câu hỏi về quyền riêng tư, dùng thông tin hỗ trợ của nhà phát hành trên trang ứng
+          dụng trong Microsoft Store.
+        </p>
+      </section>
+    </main>
+    <footer class="wrap">
+      <p>Published by Le Nguyen Gia Quan</p>
+    </footer>
+  </body>
+</html>

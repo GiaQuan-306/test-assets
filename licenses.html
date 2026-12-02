@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Notices and source references for third-party components used by the Microsoft Store edition of Video Download Desk."
+    />
+    <title>Third-party licenses | Video Download Desk</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --background: #f4f7f6;
+        --surface: #fff;
+        --text: #162620;
+        --muted: #41554d;
+        --accent: #14604b;
+        --border: #c7d6ce;
+        font-family: "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --background: #101418;
+          --surface: #1d252c;
+          --text: #e8edf2;
+          --muted: #b9c8c2;
+          --accent: #76d7b5;
+          --border: #50635c;
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--background);
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      .wrap {
+        width: min(100% - 2rem, 48rem);
+        margin-inline: auto;
+      }
+      header {
+        padding-block: 1.75rem 1rem;
+      }
+      header p {
+        margin: 0.25rem 0 0.75rem;
+        color: var(--muted);
+      }
+      .brand {
+        font-size: 1.2rem;
+        font-weight: 700;
+      }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.25rem 1rem;
+      }
+      nav a,
+      .language {
+        display: inline-flex;
+        align-items: center;
+        min-height: 2rem;
+      }
+      nav [aria-current="page"] {
+        color: var(--text);
+        font-weight: 700;
+      }
+
+      main {
+        padding: clamp(1rem, 4vw, 2rem);
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+      }
+
+      h1,
+      h2,
+      h3 {
+        line-height: 1.25;
+      }
+      h1 {
+        margin: 0 0 0.75rem;
+        font-size: clamp(1.7rem, 5vw, 2.25rem);
+      }
+      h2 {
+        margin: 1.75rem 0 0.5rem;
+        font-size: 1.25rem;
+      }
+      h3 {
+        margin: 1.25rem 0 0.4rem;
+        font-size: 1.05rem;
+      }
+      p,
+      ul {
+        margin: 0.6rem 0;
+      }
+      ul {
+        padding-inline-start: 1.35rem;
+      }
+      li + li {
+        margin-block-start: 0.35rem;
+      }
+      [lang="vi"].translation {
+        margin-block-start: 2rem;
+        padding-block-start: 0.25rem;
+        border-block-start: 1px solid var(--border);
+      }
+      a {
+        color: var(--accent);
+        text-underline-offset: 0.2em;
+        overflow-wrap: anywhere;
+      }
+      :focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 4px;
+      }
+      .skip {
+        position: absolute;
+        top: 0.5rem;
+        left: 1rem;
+        padding: 0.4rem 0.8rem;
+        transform: translateY(-200%);
+        background: var(--surface);
+      }
+      .skip:focus {
+        transform: none;
+      }
+      footer {
+        padding-block: 0.85rem 1.75rem;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap">
+      <a class="brand" href="index.html">Video Download Desk</a>
+      <p>Microsoft Store edition</p>
+      <nav aria-label="Site navigation">
+        <a href="index.html">Overview</a>
+        <a href="privacy-policy.html">Privacy</a>
+        <a href="terms-of-use.html">Terms</a>
+        <a href="licenses.html" aria-current="page">Licenses</a>
+      </nav>
+    </header>
+    <main class="wrap" id="main" tabindex="-1">
+      <h1>Third-party licenses</h1>
+      <p>Components used in the Microsoft Store edition are governed by their own licenses.</p>
+      <a class="language" href="#vi" lang="vi">Đọc bản tiếng Việt</a>
+      <h2>FFmpeg and FFprobe</h2>
+      <p>
+        The Store package includes the Windows x64 build <code>n8.1.3-1018-g945159fc5b</code>. The
+        build is recorded as <strong>LGPL-3.0-or-later</strong>. Its license notice is included in
+        the package as <code>licenses/MEDIA-NOTICES.txt</code>.
+      </p>
+      <ul>
+        <li>
+          <a href="https://www.gnu.org/licenses/lgpl-3.0.html"
+            >GNU Lesser General Public License, version 3</a
+          >
+          and
+          <a href="https://www.gnu.org/licenses/gpl-3.0.html"
+            >GNU General Public License, version 3</a
+          >.
+        </li>
+        <li>
+          <a href="https://github.com/FFmpeg/FFmpeg/tree/945159fc5ba05803b630b64bfe62ace6d50b85ad"
+            >FFmpeg source revision</a
+          >
+        </li>
+        <li>
+          <a
+            href="https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/c749f2e6531ef8ff4b83c5babe7af739d5243aa6"
+            >Build scripts and configuration revision</a
+          >
+        </li>
+        <li>
+          <a
+            href="https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/tag/autobuild-2026-11-30-12-45"
+            >Upstream Windows build release</a
+          >
+        </li>
+      </ul>
+      <h2>Interface and runtime components</h2>
+      <ul>
+        <li><a href="https://github.com/tauri-apps/tauri">Tauri</a> · MIT or Apache-2.0</li>
+        <li>
+          <a href="https://github.com/facebook/react/blob/main/LICENSE">React and React DOM</a> ·
+          MIT
+        </li>
+        <li>
+          <a href="https://github.com/phosphor-icons/react">Phosphor Icons for React</a> · MIT
+        </li>
+        <li>
+          <a href="https://github.com/shadcn-ui/ui/blob/main/LICENSE.md">shadcn/ui</a> · MIT. The
+          app includes the license text for the adapted button.
+        </li>
+        <li><a href="https://www.sqlite.org/copyright.html">SQLite</a> · Public domain</li>
+      </ul>
+      <p>
+        The Store package contains the project’s third-party notices under <code>licenses/</code>.
+      </p>
+      <section class="translation" id="vi" lang="vi" aria-labelledby="vi-title">
+        <h2 id="vi-title">Giấy phép bên thứ ba</h2>
+        <p>Các thành phần trong bản Microsoft Store tuân theo giấy phép của từng thành phần.</p>
+        <h3>FFmpeg và FFprobe</h3>
+        <p>
+          Gói Store đi kèm bản Windows x64 <code>n8.1.3-1018-g945159fc5b</code>, được ghi nhận theo
+          <strong>LGPL-3.0-or-later</strong>. Thông báo giấy phép nằm trong tệp
+          <code>licenses/MEDIA-NOTICES.txt</code> của gói.
+        </p>
+        <ul>
+          <li>
+            <a href="https://www.gnu.org/licenses/lgpl-3.0.html">Giấy phép GNU LGPL phiên bản 3</a>
+            và
+            <a href="https://www.gnu.org/licenses/gpl-3.0.html">Giấy phép GNU GPL phiên bản 3</a>.
+          </li>
+          <li>
+            <a href="https://github.com/FFmpeg/FFmpeg/tree/945159fc5ba05803b630b64bfe62ace6d50b85ad"
+              >Phiên bản mã nguồn FFmpeg</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/c749f2e6531ef8ff4b83c5babe7af739d5243aa6"
+              >Phiên bản mã và cấu hình build</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/tag/autobuild-2026-11-30-12-45"
+              >Bản phát hành Windows từ nguồn cung cấp</a
+            >
+          </li>
+        </ul>
+        <h3>Thành phần giao diện và thư viện</h3>
+        <p>
+          Tauri áp dụng MIT hoặc Apache-2.0. React, React DOM, Phosphor Icons for React và shadcn/ui
+          áp dụng MIT. SQLite thuộc phạm vi công cộng. Xem liên kết của từng thành phần trong danh
+          sách phía trên và thư mục <code>licenses/</code> của gói Store.
+        </p>
+      </section>
+    </main>
+    <footer class="wrap">
+      <p>Published by Le Nguyen Gia Quan</p>
+    </footer>
+  </body>
+</html>
